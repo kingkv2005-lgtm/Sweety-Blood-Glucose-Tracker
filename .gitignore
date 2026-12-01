@@ -1,0 +1,28 @@
+# Dependencies
+node_modules/
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Build output
+dist/
+build/
+
+# Logs
+*.log
+npm-debug.log*
+
+# Testing
+coverage/
+
+# Installers
+*.exe
+*.msi
+
+# Editor and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
